@@ -1,0 +1,6 @@
+unsloth
+torchvision
+torchaudio
+transformers
+scikit-learn
+triton
